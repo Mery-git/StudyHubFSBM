@@ -1,0 +1,765 @@
+/* DESIGN */
+
+
+/* =========================================
+   1. GENERAL SETTINGS
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #F5F1E8;
+    color: #303B48;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+    color: #14243A;
+    font-family: Georgia, serif;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 38px;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+h3 {
+    font-size: 22px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+a {
+    color: #243B53;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #C2A878;
+    text-decoration: underline;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* =========================================
+   2. REUSABLE CONTAINER
+========================================= */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   3. HEADER
+========================================= */
+
+.site-header {
+    background-color: #14243A;
+    color: #FFFFFF;
+    padding: 18px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #FFFFFF;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo:hover {
+    color: #C2A878;
+    text-decoration: none;
+}
+
+
+/* =========================================
+   4. NAVIGATION
+========================================= */
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.main-nav li {
+    margin-left: 22px;
+}
+
+.main-nav a {
+    color: #FFFFFF;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.main-nav a:hover {
+    color: #C2A878;
+}
+
+
+/* =========================================
+   5. LANGUAGE SWITCH
+========================================= */
+
+.language-switch a {
+    color: #FFFFFF;
+    border: 1px solid #C2A878;
+    border-radius: 4px;
+    padding: 6px 12px;
+    margin-left: 8px;
+}
+
+.language-switch a:hover {
+    background-color: #C2A878;
+    color: #14243A;
+    text-decoration: none;
+}
+
+
+/* =========================================
+   6. HERO SECTION
+========================================= */
+
+.hero {
+    background-color: #243B53;
+    color: #FFFFFF;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.hero h1 {
+    color: #FFFFFF;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #E3DED3;
+    font-size: 18px;
+    max-width: 750px;
+    margin: 0 auto 25px auto;
+}
+
+
+/* =========================================
+   7. SECTIONS
+========================================= */
+
+.section {
+    padding: 60px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-description {
+    color: #697586;
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 30px auto;
+}
+
+
+/* =========================================
+   8. FLEXBOX CARDS
+========================================= */
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #FFFFFF;
+    border: 1px solid #E3DED3;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(20, 36, 58, 0.08);
+    padding: 25px;
+    width: 27%;
+    margin: 12px;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #697586;
+}
+
+.card:hover {
+    box-shadow: 0 6px 16px rgba(20, 36, 58, 0.15);
+    transform: translateY(-4px);
+    transition: 0.3s;
+}
+
+
+/* =========================================
+   9. SUBJECT PAGE
+========================================= */
+
+.subject-header {
+    background-color: #243B53;
+    color: #FFFFFF;
+    padding: 45px 0;
+}
+
+.subject-header h1 {
+    color: #FFFFFF;
+    margin-bottom: 10px;
+}
+
+.subject-header p {
+    color: #E3DED3;
+}
+
+.subject-content {
+    background-color: #FFFFFF;
+    border: 1px solid #E3DED3;
+    border-radius: 8px;
+    padding: 30px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.subject-content h2 {
+    border-bottom: 2px solid #C2A878;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.resource-list {
+    margin-left: 25px;
+}
+
+.resource-list li {
+    margin-bottom: 12px;
+}
+
+
+/* =========================================
+   10. BUTTONS
+========================================= */
+
+.btn {
+    display: inline-block;
+    padding: 11px 24px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: #14243A;
+    color: #FFFFFF;
+    border: 1px solid #14243A;
+}
+
+.btn-primary:hover {
+    background-color: #243B53;
+    color: #C2A878;
+    text-decoration: none;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #14243A;
+    border: 1px solid #C2A878;
+}
+
+.btn-secondary:hover {
+    background-color: #C2A878;
+    color: #14243A;
+    text-decoration: none;
+}
+
+
+/* =========================================
+   11. FOOTER
+========================================= */
+
+.site-footer {
+    background-color: #14243A;
+    color: #E3DED3;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.site-footer p {
+    margin-bottom: 8px;
+}
+
+.site-footer a {
+    color: #C2A878;
+}
+
+.site-footer a:hover {
+    color: #FFFFFF;
+}
+
+
+/* =========================================
+   12. FORMS
+========================================= */
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #A7A9AC;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+input:focus, textarea:focus {
+    border: 2px solid #243B53;
+}
+
+
+/* =========================================
+   13. RESPONSIVE DESIGN
+========================================= */
+
+@media screen and (max-width: 768px) {
+
+    .header-content {
+        flex-direction: column;
+    }
+
+    .main-nav {
+        margin-top: 15px;
+    }
+
+    .main-nav ul {
+        justify-content: center;
+    }
+
+    .main-nav li {
+        margin: 7px 10px;
+    }
+
+    .hero {
+        padding: 50px 0;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .card {
+        width: 80%;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+}
+
+
+/* ========================================
+   PAGE MATIERES — REPERTOIRE ACADEMIQUE
+======================================== */
+
+.subjects-intro {
+    background-color: #F5F1E8;
+    padding: 75px 0 45px;
+}
+
+.subjects-intro h1 {
+    color: #14243A;
+    font-family: Georgia, serif;
+    font-size: 42px;
+    font-weight: normal;
+    margin-top: 20px;
+    margin-bottom: 18px;
+}
+
+.subjects-intro-text {
+    color: #526174;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 650px;
+}
+
+.subjects-intro-note {
+    border-top: 1px solid #D8D1C4;
+    margin-top: 40px;
+    padding-top: 18px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.subjects-intro-note span {
+    color: #697586;
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin-right: 35px;
+    margin-bottom: 8px;
+}
+
+.subject-directory {
+    background-color: #FFFFFF;
+    padding: 65px 0 75px;
+}
+
+.directory-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 35px;
+}
+
+.directory-heading h2 {
+    color: #14243A;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: normal;
+    margin-top: 12px;
+}
+
+.directory-description {
+    color: #697586;
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 320px;
+}
+
+.subject-row {
+    display: flex;
+    align-items: center;
+    border-top: 1px solid #E3DED3;
+    padding: 25px 12px;
+    transition: background-color 0.3s;
+}
+
+.subject-row:last-child {
+    border-bottom: 1px solid #E3DED3;
+}
+
+.subject-row:hover {
+    background-color: #F8F6F1;
+}
+
+.subject-number {
+    color: #C2A878;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    width: 75px;
+}
+
+.subject-info {
+    flex: 1;
+}
+
+.subject-category {
+    color: #8A8173;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 7px;
+}
+
+.subject-info h3 {
+    color: #14243A;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.subject-open {
+    color: #243B53;
+    font-size: 13px;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.subject-open span {
+    color: #C2A878;
+    font-size: 19px;
+    margin-left: 8px;
+}
+
+.subject-open:hover {
+    color: #C2A878;
+}
+
+.subjects-note {
+    background-color: #EEEAE1;
+    padding: 25px 0;
+}
+
+.subjects-note p {
+    color: #526174;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+
+    .subjects-intro {
+        padding: 55px 0 35px;
+    }
+
+    .subjects-intro h1 {
+        font-size: 32px;
+    }
+
+    .directory-heading {
+        display: block;
+    }
+
+    .directory-description {
+        margin-top: 15px;
+    }
+
+    .subject-row {
+        padding: 22px 5px;
+    }
+
+    .subject-number {
+        width: 42px;
+        font-size: 17px;
+    }
+
+    .subject-info h3 {
+        font-size: 17px;
+    }
+
+    .subject-open {
+        font-size: 0;
+    }
+
+    .subject-open span {
+        font-size: 22px;
+        margin-left: 5px;
+    }
+}
+
+
+/* ========================================
+   SUBJECT DETAIL PAGES
+======================================== */
+
+.subject-breadcrumb {
+    padding-top: 22px;
+    padding-bottom: 22px;
+    font-size: 12px;
+    color: #697586;
+}
+
+.subject-breadcrumb a {
+    color: #526174;
+    text-decoration: none;
+}
+
+.subject-breadcrumb a:hover {
+    color: #C2A878;
+}
+
+.subject-breadcrumb span {
+    margin-left: 7px;
+    margin-right: 7px;
+}
+
+.subject-page-intro {
+    background-color: #F5F1E8;
+    padding: 60px 0 55px;
+}
+
+.subject-page-number {
+    color: #9B8969;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    margin-top: 35px;
+    margin-bottom: 12px;
+}
+
+.subject-page-intro h1 {
+    color: #14243A;
+    font-family: Georgia, serif;
+    font-size: 45px;
+    font-weight: normal;
+    margin-bottom: 18px;
+}
+
+.subject-page-description {
+    color: #526174;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 680px;
+}
+
+.subject-page-meta {
+    display: flex;
+    flex-wrap: wrap;
+    border-top: 1px solid #D8D1C4;
+    margin-top: 35px;
+    padding-top: 18px;
+}
+
+.subject-page-meta span {
+    color: #697586;
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin-right: 30px;
+    margin-bottom: 8px;
+}
+
+.subject-page-content {
+    background-color: #FFFFFF;
+    padding: 65px 0 75px;
+}
+
+.subject-content-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 35px;
+}
+
+.subject-content-heading h2 {
+    color: #14243A;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: normal;
+    margin-top: 12px;
+}
+
+.subject-content-heading > p {
+    color: #697586;
+    font-size: 13px;
+    line-height: 1.7;
+    max-width: 300px;
+}
+
+.resource-section {
+    display: flex;
+    border-top: 1px solid #E3DED3;
+    padding: 30px 12px;
+}
+
+.resource-section:last-child {
+    border-bottom: 1px solid #E3DED3;
+}
+
+.resource-section-number {
+    color: #C2A878;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    width: 75px;
+}
+
+.resource-section-content {
+    flex: 1;
+}
+
+.resource-section-content h3 {
+    color: #14243A;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+.resource-section-content > p {
+    color: #526174;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.resource-status {
+    color: #9B8969 !important;
+    font-size: 12px !important;
+    margin-top: 15px;
+}
+
+.subject-return {
+    background-color: #EEEAE1;
+    padding: 25px 0;
+}
+
+.subject-return a {
+    color: #243B53;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.subject-return a:hover {
+    color: #C2A878;
+}
+
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+
+    .subject-page-intro {
+        padding: 45px 0;
+    }
+
+    .subject-page-intro h1 {
+        font-size: 34px;
+    }
+
+    .subject-content-heading {
+        display: block;
+    }
+
+    .subject-content-heading > p {
+        margin-top: 15px;
+    }
+
+    .resource-section {
+        padding: 25px 5px;
+    }
+
+    .resource-section-number {
+        width: 42px;
+        font-size: 17px;
+    }
+
+    .resource-section-content h3 {
+        font-size: 20px;
+    }
+
+}

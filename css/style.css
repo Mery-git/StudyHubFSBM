@@ -763,3 +763,85 @@ input:focus, textarea:focus {
     }
 
 }
+
+
+/* ========================================
+   LECTURE DOCUMENTS
+======================================== */
+
+.lecture-list {
+    margin-top: 25px;
+}
+
+.lecture-list .resource-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    margin-bottom: 10px;
+    background-color: #FFFFFF;
+    border: 1px solid #E3DED3;
+    border-left: 3px solid #C2A878;
+    border-radius: 4px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.lecture-list .resource-item:hover {
+    transform: translateX(4px);
+    box-shadow: 0 3px 10px rgba(20, 36, 58, 0.08);
+}
+
+.lecture-number {
+    color: #C2A878;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    margin-right: 20px;
+}
+
+.lecture-list .resource-item h4 {
+    margin: 0;
+    margin-right: auto;
+    color: #14243A;
+    font-family: Georgia, serif;
+    font-size: 16px;
+}
+
+.lecture-list .resource-item a {
+    display: inline-block;
+    padding: 8px 14px;
+    color: #FFFFFF;
+    background-color: #14243A;
+    text-decoration: none;
+    border-radius: 3px;
+    font-size: 13px;
+    transition: background-color 0.3s;
+}
+
+.lecture-list .resource-item a:hover {
+    background-color: #243B53;
+    color: #C2A878;
+}
+
+
+/* Responsive Design */
+
+@media screen and (max-width: 600px) {
+
+    .lecture-list .resource-item {
+        padding: 12px;
+    }
+
+    .lecture-number {
+        margin-right: 10px;
+    }
+
+    .lecture-list .resource-item h4 {
+        font-size: 14px;
+    }
+
+    .lecture-list .resource-item a {
+        padding: 7px 9px;
+        font-size: 12px;
+    }
+
+}

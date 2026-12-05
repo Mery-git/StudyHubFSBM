@@ -2,32 +2,43 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="StudyHub — An academic space for FSBM Computer Science students.">
-    <title>StudyHub — Home</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <link rel="icon" href="../../assets/favicon.jpeg" type="image/jpeg">
-    <link rel="stylesheet" href="../../css/style.css">
+    <meta name="description" content="FSBM Academic Space is an academic space for third-semester Computer Science students at the Faculty of Sciences Ben M'Sik: subjects, lectures, tutorials, practical work and a student guide." />
+
+    <meta name="keywords" content="FSBM, Faculty of Sciences Ben M'Sik, Computer Science, Semester 3, lectures, tutorials, learning resources" />
+
+    <meta name="author" content="FSBM Academic Space Team" />
+
+    <title>FSBM Academic Space — Home</title>
+
+    <link rel="icon" type="image/jpeg" href="../../assets/favicon.jpeg" />
+    <link rel="stylesheet" href="../../css/style.css" />
 </head>
 
-<body>
+<body class="home-page">
 
     <!-- Website header -->
     <header class="site-header">
+
         <div class="container header-content">
 
-            <a href="home.html" class="logo">StudyHub.</a>
+            <a href="home.html" class="logo logo-brand">
+                <span class="logo-mark">
+                    <img src="../../assets/images/fsbm-logo.png" alt="Logo of the Faculty of Sciences Ben M'Sik (FSBM)" />
+                </span>
+                <span class="logo-name">FSBM Academic Space</span>
+            </a>
 
             <nav class="main-nav">
-               <ul>
-                <li><a href="home.html">Home</a></li>
-                <li><a href="subjects.html">Subjects</a></li>
-                <li><a href="resources.html">Resources</a></li>
-                <li><a href="guide.html">Student Guide</a></li>
-                <li><a href="about.html">About</a></li>
-               </ul>
-               
+                <ul>
+                    <li><a href="home.html" class="active">Home</a></li>
+                    <li><a href="subjects.html">Subjects</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                    <li><a href="guide.html">Student Guide</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
             </nav>
 
             <div class="language-switch">
@@ -37,60 +48,78 @@
             </div>
 
         </div>
+
     </header>
 
 
+    <!-- Main content -->
     <main>
 
         <!-- Main introduction -->
         <section class="hero hero-editorial">
+
             <div class="container">
 
-                <p class="hero-kicker">
-                    FSBM — COMPUTER SCIENCE — SEMESTER 3
-                </p>
+                <div class="hero-text">
 
-                <h1 class="hero-title">
-                    Learn. Understand. Progress.
-                </h1>
+                    <p class="hero-kicker">
+                        FSBM — COMPUTER SCIENCE — SEMESTER 3
+                    </p>
 
-                <p class="hero-description">
-                    An organized academic space bringing together
-                    the subjects and learning resources of the
-                    third-semester Computer Science students
-                    at the Faculty of Sciences Ben M'Sik.
-                </p>
+                    <h1 class="hero-title">
+                        Learn.<br />
+                        Understand.<br />
+                        Progress.
+                    </h1>
 
-                <a href="subjects.html" class="hero-link">
-                    Explore the subjects <span>→</span>
-                </a>
+                    <p class="hero-description">
+                        An organized academic space bringing together
+                        the subjects and learning resources of the
+                        third-semester Computer Science students
+                        at the Faculty of Sciences Ben M'Sik.
+                    </p>
 
-                <div class="hero-reference">
-                    <span>01 — LECTURES</span>
-                    <span>02 — TUTORIALS & PRACTICAL WORK</span>
-                    <span>03 — REVISION</span>
+                    <div class="hero-buttons">
+                        <a href="subjects.html" class="hero-btn hero-btn-primary">
+                            Explore the subjects →
+                        </a>
+                        <a href="resources.html" class="hero-btn hero-btn-secondary">
+                            Browse the resources
+                        </a>
+                    </div>
+
+                    <div class="hero-reference">
+                        <span>01 — LECTURES</span>
+                        <span>02 — TUTORIALS &amp; PRACTICAL WORK</span>
+                        <span>03 — REVISION</span>
+                    </div>
+
                 </div>
 
             </div>
+
         </section>
 
 
         <!-- Presentation -->
         <section class="section home-introduction">
+
             <div class="container home-introduction-content">
 
-                <div>
+                <div class="home-introduction-heading">
+
                     <p class="home-label">PRESENTATION</p>
 
-                    <h2 class="section-title">
+                    <h2>
                         An academic space built around your semester.
                     </h2>
+
                 </div>
 
                 <div class="home-introduction-text">
 
                     <p>
-                        StudyHub is a student-oriented academic website
+                        FSBM Academic Space is a student-oriented academic website
                         designed to make access to learning materials
                         clearer and more organized.
                     </p>
@@ -105,16 +134,106 @@
                 </div>
 
             </div>
+
+        </section>
+
+
+        <!-- Subjects overview -->
+        <section class="section home-subjects">
+
+            <div class="container">
+
+                <div class="home-section-heading">
+
+                    <p class="home-label">THE SUBJECTS</p>
+
+                    <h2>Seven subjects, one space.</h2>
+
+                </div>
+
+                <div class="home-subjects-list">
+
+                    <article class="home-subject-card">
+                        <div>
+                            <p class="home-subject-number">01</p>
+                            <p class="home-subject-category">Mathematics</p>
+                            <h3>Probability and Statistics</h3>
+                        </div>
+                        <a href="subjects/probability-statistics.html" class="home-subject-link">View →</a>
+                    </article>
+
+                    <article class="home-subject-card">
+                        <div>
+                            <p class="home-subject-number">02</p>
+                            <p class="home-subject-category">Programming</p>
+                            <h3>C Programming</h3>
+                        </div>
+                        <a href="subjects/c-programming.html" class="home-subject-link">View →</a>
+                    </article>
+
+                    <article class="home-subject-card">
+                        <div>
+                            <p class="home-subject-number">03</p>
+                            <p class="home-subject-category">Computer Science</p>
+                            <h3>Computer Architecture</h3>
+                        </div>
+                        <a href="subjects/computer-architecture.html" class="home-subject-link">View →</a>
+                    </article>
+
+                    <article class="home-subject-card">
+                        <div>
+                            <p class="home-subject-number">04</p>
+                            <p class="home-subject-category">Object-Oriented Programming</p>
+                            <h3>OOP and UML</h3>
+                        </div>
+                        <a href="subjects/oop-uml.html" class="home-subject-link">View →</a>
+                    </article>
+
+                    <article class="home-subject-card">
+                        <div>
+                            <p class="home-subject-number">05</p>
+                            <p class="home-subject-category">Computer Systems</p>
+                            <h3>Operating Systems</h3>
+                        </div>
+                        <a href="subjects/operating-systems.html" class="home-subject-link">View →</a>
+                    </article>
+
+                    <article class="home-subject-card">
+                        <div>
+                            <p class="home-subject-number">06</p>
+                            <p class="home-subject-category">Web Development</p>
+                            <h3>Web Technology 1</h3>
+                        </div>
+                        <a href="subjects/web-technology1.html" class="home-subject-link">View →</a>
+                    </article>
+
+                    <article class="home-subject-card">
+                        <div>
+                            <p class="home-subject-number">07</p>
+                            <p class="home-subject-category">Languages</p>
+                            <h3>French</h3>
+                        </div>
+                        <a href="subjects/french.html" class="home-subject-link">View →</a>
+                    </article>
+
+                </div>
+
+            </div>
+
         </section>
 
 
         <!-- Website sections -->
         <section class="section home-index">
+
             <div class="container">
 
                 <div class="home-section-heading">
-                    <p class="home-label">EXPLORE STUDYHUB</p>
-                    <h2 class="section-title">The website sections</h2>
+
+                    <p class="home-label">EXPLORE FSBM ACADEMIC SPACE</p>
+
+                    <h2>The website sections</h2>
+
                 </div>
 
 
@@ -123,16 +242,19 @@
                     <span class="home-index-number">01</span>
 
                     <div class="home-index-content">
+
                         <h3>Subjects</h3>
+
                         <p>
                             Explore the seven subjects of the
                             third semester and access their
                             dedicated academic pages.
                         </p>
+
                     </div>
 
                     <a href="subjects.html" class="home-index-link">
-                        Explore <span>→</span>
+                        Explore →
                     </a>
 
                 </article>
@@ -143,15 +265,18 @@
                     <span class="home-index-number">02</span>
 
                     <div class="home-index-content">
+
                         <h3>Resources</h3>
+
                         <p>
                             Find the available lectures, tutorials,
                             practical work and corrections.
                         </p>
+
                     </div>
 
                     <a href="resources.html" class="home-index-link">
-                        Browse <span>→</span>
+                        Browse →
                     </a>
 
                 </article>
@@ -162,28 +287,34 @@
                     <span class="home-index-number">03</span>
 
                     <div class="home-index-content">
+
                         <h3>Student Guide</h3>
+
                         <p>
                             Access useful information and guidance
                             for organizing your university studies.
                         </p>
+
                     </div>
 
                     <a href="guide.html" class="home-index-link">
-                        Discover <span>→</span>
+                        Discover →
                     </a>
 
                 </article>
 
             </div>
+
         </section>
 
 
         <!-- Project information -->
         <section class="home-project">
+
             <div class="container home-project-content">
 
-                <div>
+                <div class="home-project-text">
+
                     <p class="home-label">THE PROJECT</p>
 
                     <h2>
@@ -191,17 +322,19 @@
                     </h2>
 
                     <p>
-                        StudyHub is an academic initiative created
+                        FSBM Academic Space is an academic initiative created
                         to facilitate the organization and sharing
                         of educational resources among students.
                     </p>
+
                 </div>
 
                 <a href="about.html" class="home-project-link">
-                    Learn more about the project <span>→</span>
+                    Learn more about the project →
                 </a>
 
             </div>
+
         </section>
 
     </main>
@@ -209,20 +342,28 @@
 
     <!-- Website footer -->
     <footer class="site-footer">
+
         <div class="container">
 
-            <p>
-                <strong>StudyHub.</strong>
-                — An academic space for FSBM students.
-            </p>
+            <div class="home-footer-logo">
+                <img src="../../assets/images/fsbm-logo.png" alt="Logo of the Faculty of Sciences Ben M'Sik (FSBM)" />
+            </div>
+
+            <p class="home-footer-name">FSBM Academic Space</p>
 
             <p>
                 Faculty of Sciences Ben M'Sik ·
                 Hassan II University of Casablanca
             </p>
 
+            <p>
+                University project — Computer Science, Semester 3
+            </p>
+
         </div>
+
     </footer>
 
 </body>
+
 </html>

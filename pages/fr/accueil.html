@@ -2,31 +2,38 @@
 <html lang="fr">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <meta name="description" content="StudyHub, espace de ressources pédagogiques pour les étudiants en Informatique S3 à la Faculté des Sciences Ben M'Sik.">
+    <meta name="description" content="FSBM Academic Space est un espace de ressources pédagogiques destiné aux étudiants en Informatique S3 de la Faculté des Sciences Ben M'Sik : matières, cours, travaux dirigés, travaux pratiques et guide étudiant." />
 
-    <meta name="author" content="Équipe StudyHub">
+    <meta name="keywords" content="FSBM, Faculté des Sciences Ben M'Sik, Informatique, S3, cours, TD, TP, ressources pédagogiques" />
 
-    <title>StudyHub — Accueil</title>
+    <meta name="author" content="Équipe FSBM Academic Space" />
 
-    <link rel="icon" type="image/jpeg" href="../../assets/favicon.jpeg">
-    <link rel="stylesheet" href="../../css/style.css">
+    <title>FSBM Academic Space — Accueil</title>
+
+    <link rel="icon" type="image/jpeg" href="../../assets/favicon.jpeg" />
+    <link rel="stylesheet" href="../../css/style.css" />
 </head>
 
-<body>
+<body class="home-page">
 
     <!-- EN-TÊTE DU SITE -->
     <header class="site-header">
 
         <div class="container header-content">
 
-            <a href="accueil.html" class="logo">StudyHub.</a>
+            <a href="accueil.html" class="logo logo-brand">
+                <span class="logo-mark">
+                    <img src="../../assets/images/fsbm-logo.png" alt="Logo de la Faculté des Sciences Ben M'Sik (FSBM)" />
+                </span>
+                <span class="logo-name">FSBM Academic Space</span>
+            </a>
 
             <nav class="main-nav">
                 <ul>
-                    <li><a href="accueil.html">Accueil</a></li>
+                    <li><a href="accueil.html" class="active">Accueil</a></li>
                     <li><a href="matieres.html">Matières</a></li>
                     <li><a href="ressources.html">Ressources</a></li>
                     <li><a href="guide.html">Guide étudiant</a></li>
@@ -35,7 +42,8 @@
             </nav>
 
             <div class="language-switch">
-                <a href="accueil.html">FR</a>
+                <a href="accueil.html" class="current-language">FR</a>
+                <span>|</span>
                 <a href="../en/home.html">EN</a>
             </div>
 
@@ -52,30 +60,39 @@
 
             <div class="container">
 
-                <p class="hero-kicker">
-                    FSBM — INFORMATIQUE — SEMESTRE 3
-                </p>
+                <div class="hero-text">
 
-                <h1 class="hero-title">
-                    Apprendre.<br>
-                    Comprendre.<br>
-                    Progresser.
-                </h1>
+                    <p class="hero-kicker">
+                        FSBM — INFORMATIQUE — SEMESTRE 3
+                    </p>
 
-                <p class="hero-description">
-                    Un espace de ressources pédagogiques conçu
-                    pour accompagner les étudiants en Informatique S3
-                    à la Faculté des Sciences Ben M'Sik.
-                </p>
+                    <h1 class="hero-title">
+                        Apprendre.<br />
+                        Comprendre.<br />
+                        Progresser.
+                    </h1>
 
-                <a href="matieres.html" class="hero-link">
-                    Explorer les matières →
-                </a>
+                    <p class="hero-description">
+                        Un espace de ressources pédagogiques conçu
+                        pour accompagner les étudiants en Informatique S3
+                        à la Faculté des Sciences Ben M'Sik.
+                    </p>
 
-                <div class="hero-reference">
-                    <span>01 — COURS</span>
-                    <span>02 — TD & TP</span>
-                    <span>03 — RÉVISION</span>
+                    <div class="hero-buttons">
+                        <a href="matieres.html" class="hero-btn hero-btn-primary">
+                            Explorer les matières →
+                        </a>
+                        <a href="ressources.html" class="hero-btn hero-btn-secondary">
+                            Consulter les ressources
+                        </a>
+                    </div>
+
+                    <div class="hero-reference">
+                        <span>01 — COURS</span>
+                        <span>02 — TD &amp; TP</span>
+                        <span>03 — RÉVISION</span>
+                    </div>
+
                 </div>
 
             </div>
@@ -88,18 +105,20 @@
 
             <div class="container home-introduction-content">
 
-                <div class="home-label">
-                    PRÉSENTATION
-                </div>
+                <div class="home-introduction-heading">
 
-                <div class="home-introduction-text">
+                    <p class="home-label">PRÉSENTATION</p>
 
                     <h2>
                         Un espace organisé autour de votre semestre.
                     </h2>
 
+                </div>
+
+                <div class="home-introduction-text">
+
                     <p>
-                        StudyHub rassemble les matières et les ressources
+                        FSBM Academic Space rassemble les matières et les ressources
                         pédagogiques du semestre Informatique S3 dans
                         un environnement simple et structuré.
                     </p>
@@ -118,6 +137,91 @@
         </section>
 
 
+        <!-- APERÇU DES MATIÈRES -->
+        <section class="section home-subjects">
+
+            <div class="container">
+
+                <div class="home-section-heading">
+
+                    <p class="home-label">LES MATIÈRES</p>
+
+                    <h2>Sept matières, un seul espace.</h2>
+
+                </div>
+
+                <div class="home-subjects-list">
+
+                    <article class="home-subject-card">
+                        <div>
+                            <p class="home-subject-number">01</p>
+                            <p class="home-subject-category">Mathématiques</p>
+                            <h3>Probabilités et Statistiques</h3>
+                        </div>
+                        <a href="matieres/probabilites-statistiques.html" class="home-subject-link">Consulter →</a>
+                    </article>
+
+                    <article class="home-subject-card">
+                        <div>
+                            <p class="home-subject-number">02</p>
+                            <p class="home-subject-category">Programmation</p>
+                            <h3>Programmation C</h3>
+                        </div>
+                        <a href="matieres/programmation-c.html" class="home-subject-link">Consulter →</a>
+                    </article>
+
+                    <article class="home-subject-card">
+                        <div>
+                            <p class="home-subject-number">03</p>
+                            <p class="home-subject-category">Informatique</p>
+                            <h3>Architecture des ordinateurs</h3>
+                        </div>
+                        <a href="matieres/architecture.html" class="home-subject-link">Consulter →</a>
+                    </article>
+
+                    <article class="home-subject-card">
+                        <div>
+                            <p class="home-subject-number">04</p>
+                            <p class="home-subject-category">Programmation orientée objet</p>
+                            <h3>POO et UML</h3>
+                        </div>
+                        <a href="matieres/poo-uml.html" class="home-subject-link">Consulter →</a>
+                    </article>
+
+                    <article class="home-subject-card">
+                        <div>
+                            <p class="home-subject-number">05</p>
+                            <p class="home-subject-category">Systèmes informatiques</p>
+                            <h3>Systèmes d'exploitation</h3>
+                        </div>
+                        <a href="matieres/systemes-exploitation.html" class="home-subject-link">Consulter →</a>
+                    </article>
+
+                    <article class="home-subject-card">
+                        <div>
+                            <p class="home-subject-number">06</p>
+                            <p class="home-subject-category">Développement Web</p>
+                            <h3>Technologie Web 1</h3>
+                        </div>
+                        <a href="matieres/technologie-web1.html" class="home-subject-link">Consulter →</a>
+                    </article>
+
+                    <article class="home-subject-card">
+                        <div>
+                            <p class="home-subject-number">07</p>
+                            <p class="home-subject-category">Langues</p>
+                            <h3>Français</h3>
+                        </div>
+                        <a href="matieres/francais.html" class="home-subject-link">Consulter →</a>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
         <!-- ACCÈS AUX RUBRIQUES -->
         <section class="section home-index">
 
@@ -125,7 +229,7 @@
 
                 <div class="home-section-heading">
 
-                    <p class="home-label">EXPLORER STUDYHUB</p>
+                    <p class="home-label">EXPLORER FSBM ACADEMIC SPACE</p>
 
                     <h2>Les espaces du site</h2>
 
@@ -209,18 +313,22 @@
 
             <div class="container home-project-content">
 
-                <p class="home-label">LE PROJET</p>
+                <div class="home-project-text">
 
-                <h2>
-                    Pensé pour les étudiants de la FSBM.
-                </h2>
+                    <p class="home-label">LE PROJET</p>
 
-                <p>
-                    StudyHub est un projet universitaire réalisé
-                    dans le cadre du développement web.
-                    Il vise à organiser et à faciliter l'accès
-                    aux ressources pédagogiques du semestre.
-                </p>
+                    <h2>
+                        Pensé pour les étudiants de la FSBM.
+                    </h2>
+
+                    <p>
+                        FSBM Academic Space est un projet universitaire réalisé
+                        dans le cadre du développement web.
+                        Il vise à organiser et à faciliter l'accès
+                        aux ressources pédagogiques du semestre.
+                    </p>
+
+                </div>
 
                 <a href="apropos.html" class="home-project-link">
                     En savoir plus sur le projet →
@@ -238,7 +346,11 @@
 
         <div class="container">
 
-            <p>StudyHub.</p>
+            <div class="home-footer-logo">
+                <img src="../../assets/images/fsbm-logo.png" alt="Logo de la Faculté des Sciences Ben M'Sik (FSBM)" />
+            </div>
+
+            <p class="home-footer-name">FSBM Academic Space</p>
 
             <p>
                 Faculté des Sciences Ben M'Sik —
